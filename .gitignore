@@ -1,0 +1,7 @@
+.api_keys/
+results_rerun/
+results/lloom/*.pkl
+qualtrics/
+figures/
+wandb/
+*.ipynb

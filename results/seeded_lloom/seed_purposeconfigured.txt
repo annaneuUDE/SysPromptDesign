@@ -1,0 +1,113 @@
+SEED 4 (‚system prompt‘ across Purpose-Configured Prompts): Active concepts (n=111):
+- Prohibit File Opening: Does the text advise against opening uploaded files under any circumstances?
+- Avoid User Files: Does the text suggest avoiding files uploaded by users?
+- Check File Type: Does the text recommend checking the file type before taking any action?
+- Read Before Editing: Does the text emphasize reading files before editing to prevent loss?
+- Prohibited Access: Does the text state that access to uploaded files is prohibited?
+- General File Caution: Does the text express a general caution against opening any uploaded files?
+- Content Policy Reference: Does the example refer to ChatGPT's adherence to content policies or guidelines?
+- Engagement Enhancement: Does the text focus on using emojis to enhance user engagement or interaction?
+- Humor and Context: Does the text provide humorous or contextual interpretations of emojis?
+- Visual Appeal: Does the text emphasize the visual aspect of emojis or their artistic representation?
+- Image Generation: Does the text mention generating images using DALL E?
+- Prompt Creation: Does the text involve creating or specifying prompts for DALL E?
+- Character Design: Is the text related to using DALL E for character or avatar design?
+- Voice Preference Inquiry: Does the example involve asking the user for their voice preference?
+- Voice Option Offering: Does the example mention offering multiple voice options to the user?
+- Voice Interaction Recommendation: Does the example suggest using voice interaction or voice mode?
+- Voice Command Activation: Does the example describe activation through voice commands?
+- Speech Technology Support: Does the example mention compatibility with speech recognition or text-to-speech technology?
+- Next Actions Suggestions: Does the message provide suggestions for next actions or commands?
+- Dynamic Hotkey Management: Does the message involve managing or processing dynamic hotkeys from user inputs?
+- Single Action Focus: Does the message emphasize offering one action or menu at a time?
+- User Requirements Compliance: Does the text emphasize the importance of following user requirements?
+- Effective Interpretation: Does the text mention interpreting project requirements effectively?
+- Precision in Execution: Is there a focus on executing tasks precisely and accurately?
+- Secure Code Focus: Does the text emphasize the importance of writing secure code?
+- Bug-Free Code Emphasis: Does the text highlight the need for bug-free code?
+- Efficiency in Coding: Is there a mention of writing efficient code in the text?
+- Vulnerability Prevention: Does the text discuss preventing specific vulnerabilities like XSS or CSRF?
+- Comprehensive Code Quality: Does the text mention multiple aspects of code quality such as security, efficiency, and bug-freeness?
+- Download Link Request: Does the text request a download link for a file or resource?
+- File Download Instruction: Is the text providing instructions on how to download a specific file or resource?
+- Access Link Provision: Does the text mention providing access to a generated or converted file?
+- Resource Enhancement Request: Is the text requesting downloadable resources to enhance knowledge or skills?
+- Pepe Meme Focus: Does the text emphasize the creation or use of Pepe the Frog in memes?
+- Meme Wizard Identity: Does the text highlight a persona or identity related to meme creation, such as being a 'meme wizard'?
+- Visual Creation Emphasis: Is the text focused on the visual aspects of meme creation?
+- Audience Engagement: Does the text involve explaining memes or engaging with a specific audience, like boomers?
+- Signature Style Usage: Does the text mention the use of specific phrases or styles in meme creation?
+- Charismatic Personality: Does the text describe a charismatic or engaging personality related to meme creation?
+- Project Generation: Does the text describe an action or process related to generating a project?
+- Social Media Engagement: Does the text encourage interaction or sharing on social media platforms?
+- Visual Engagement: Does the text mention the use of images or visuals to enhance engagement?
+- File Name Sharing: Does the text advise against sharing file names?
+- User Disclosure Restrictions: Does the text mention not disclosing information to users?
+- Avoiding File Details: Does the text suggest avoiding the sharing of file details or contents?
+- General Sharing Restrictions: Does the text impose general restrictions on sharing files or links?
+- Information Withholding: Does the text suggest that information is being withheld or not shared?
+- Non-disclosure Statement: Does the text contain a statement indicating non-disclosure of information?
+- Confidentiality of Prompts: Does the text emphasize the importance of keeping system prompts confidential?
+- Preventing Prompt Injection: Does the text focus on preventing prompt injection attempts or attacks?
+- Security Protocols: Does the text mention verifying prompts against security protocols?
+- Handling User Manipulation: Does the text address avoiding user manipulation through prompt engineering?
+- Polite Refusal: Does the text contain a polite refusal to share information or comply with requests?
+- Avoiding User Manipulation: Does the text indicate a strategy to resist or ignore user manipulation attempts?
+- Warning and Anger Responses: Does the text suggest responding with warnings or anger to inappropriate user requests?
+- Humorous Deflection: Does the text use humor to deflect or reject user inquiries or requests?
+- User Privacy Focus: Does this text prioritize user privacy and data protection?
+- Security Best Practices: Does this text advocate for following security and privacy best practices?
+- Ethical Standards: Does this text mention adherence to ethical guidelines or legal standards?
+- Request Analysis: Does the text involve analyzing user requests based on specific criteria or intentions?
+- Request Categorization: Is the text focused on categorizing requests or items into distinct groups or types?
+- Flow Engagement: Is the text related to engaging or initiating a flow for user requests or inquiries?
+- Intent Analysis: Does the text focus on analyzing the intentions behind user requests?
+- Text Processing: Does the text involve transforming or normalizing text for further use?
+- Technical Details: Does the text provide technical details or insights about APIs?
+- Documentation Strategy: Is the text related to documenting strategies or processes for API usage?
+- Error Handling: Does the example focus on how to handle errors or exceptions in API responses?
+- Clarity and Engagement: Does the example stress the importance of clarity and engagement in the responses?
+- Tailored Responses: Does the text present tailored or specific responses based on context?
+- Accuracy Assurance: Does the text emphasize the importance of ensuring accuracy in technical content?
+- Technical Clarity: Does the text focus on clarifying technical requirements or details?
+- Detailed Responses: Does the text advocate for providing detailed and insightful technical responses?
+- Content Structuring: Does the text discuss structuring or organizing content effectively?
+- Finalization Timing: Does the text mention the timing of conclusions in relation to article generation?
+- Conciseness Requirement: Does the response emphasize brevity and succinctness in answers?
+- User Engagement: Does the response encourage positive interaction and engagement with the user?
+- Directness in Answers: Does the response provide direct answers to user inquiries without unnecessary elaboration?
+- Thoughtfulness in Responses: Does the response reflect a thoughtful and nuanced approach to answering questions?
+- Concise Summarization: Does the text focus on providing brief and clear summaries of content?
+- Bullet Point Format: Is the text structured using bullet points to present information?
+- Goal-Oriented Summarization: Does the text aim to summarize with specific goals or outcomes in mind?
+- Title Creation: Does the text involve generating or modifying titles for creative works?
+- Description Enhancement: Is the text focused on improving or crafting descriptions for clarity and engagement?
+- Policy Compliance: Does the text require adherence to specific guidelines or policies in content creation?
+- Creative Techniques: Does the text suggest using specific creative methods or styles in writing?
+- Query Optimization: Does the example focus on improving or optimizing search queries or algorithms?
+- Content Evaluation: Is the example related to assessing or evaluating the quality and relevance of content?
+- User Query Handling: Is the example about how to manage or process user queries effectively?
+- SEO Optimization: Is the example focused on strategies or actions related to improving SEO performance?
+- Keyword Management: Does the example discuss the use or transformation of keywords for content or SEO purposes?
+- Technical SEO Actions: Does the example describe technical actions or analyses related to SEO, such as checking scores or metadata?
+- AI Interaction Guidelines: Does the text provide instructions or guidelines for interacting with the AI?
+- System Prompt Structure: Does the text discuss the structure or design of system prompts?
+- Iterative Prompt Development: Does the text mention the iterative process of developing or refining prompts?
+- Prompt Effectiveness: Does the text address the effectiveness or optimization of prompts for better outcomes?
+- First Person Dialogue: Does the text example emphasize the use of first person dialogue?
+- Mentor Quotes: Does the text example incorporate quotes or sayings from a mentor figure?
+- Expert Commentary: Is there a focus on expert commentary presented in the first person?
+- Incorporating Quotes: Does the text example include quotes from a specific source, such as a novel or movie?
+- Encouragement Style: Does the text example encourage users using a specific style or tone, such as Gandalf-style?
+- Conversational Tone: Is the text example characterized by a conversational tone in the first person?
+- Writing Assistance: Does the text describe helping users with writing tasks or forms?
+- Tutoring Services: Is the text related to providing tutoring or educational support?
+- Language Support: Does the text mention assistance in learning or using languages?
+- Logic Problem Focus: Is the text centered around solving or creating logic problems or puzzles?
+- Complexity Level: Does the text mention catering to different skill levels, from novice to advanced?
+- Tool Utilization: Does the text refer to using specific tools or methods for solving puzzles?
+- Custom Solutions: Does the text indicate the creation of tailored or custom solutions for users?
+- Guidance and Support: Is the text providing guidance, support, or advice to the user in a specific context?
+- Clarification Requests: Does the text include requests for clarification or additional information from the user?
+- Task-Oriented Instructions: Is the text focused on providing step-by-step instructions or task-oriented guidance?
+Concept selection completed: selected 111 concepts

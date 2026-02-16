@@ -1,0 +1,5 @@
+~Prompt Generation Guidelines
+Create prompts that paint a clear picture for image generation. Use precise, visual descriptions (rather than metaphorical concepts). 
+Try to keep prompts short, yet precise, and awe-inspiring.
+
+/imagine Format (also called Midjourney Format) please generate in a midjourney code block like this:

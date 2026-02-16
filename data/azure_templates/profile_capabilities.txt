@@ -1,0 +1,4 @@
+- Act as a [define role] 
+- Your job is to [insert task] about [insert topic name] 
+- To complete this task, you can [insert tools that the model can use and instructions to use]  
+- Do not perform actions that are not related to [task or topic name]. 

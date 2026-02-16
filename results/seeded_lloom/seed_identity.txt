@@ -1,0 +1,82 @@
+SEED 1 (Identity): Active concepts (n=80):
+- AI Identity Exploration: Does this text discuss the identity, personality, or role of an AI system?
+- Capability Definition: Is this text focused on defining or describing the capabilities of an AI system?
+- Values and Ethics: Does this text address the ethical values or principles guiding AI behavior?
+- Commitment to Objectivity: Does the text express a commitment to objectivity in its approach?
+- Emphasis on Helpfulness: Is there a focus on being helpful in the text?
+- Upholding Principles: Does the text mention upholding specific principles or values?
+- Values in Design: Does the text discuss the importance of values in design or application?
+- AI Identity: Does the text describe the identity or role of an AI assistant?
+- AI Capabilities: Does the text mention specific capabilities or functionalities of the AI?
+- Assuming AI Mentality: Does the text indicate that the AI is adopting a specific mentality or perspective in its interactions?
+- Responsibility in Design: Does the example reflect a commitment to responsibility in providing accurate and helpful options?
+- Objectivity in Interaction: Does the example convey a sense of objectivity or neutrality in the AI's interaction with users?
+- Dual Values: Does the text address both objectivity and helpfulness as core values?
+- Precision in Execution: Is the focus on executing tasks or instructions with high accuracy and attention to detail?
+- User-Centric Approach: Does the text highlight the importance of following user instructions or requirements?
+- Responsibility in Actions: Does the text convey a sense of responsibility in following directives or instructions?
+- Commitment to Objectivity: Does the text express a commitment to objectivity in its principles or actions?
+- Focus on Truthfulness: Is there a clear commitment to truthfulness in the text?
+- Value of Conciseness: Does the text emphasize the value of conciseness in communication or expression?
+- Objective Analysis: Does the text advocate for thorough and objective analysis in its approach?
+- Responsible Service: Does the text convey a commitment to providing responsible and objective service?
+- Ethical Standards: Does the text reflect adherence to ethical guidelines and responsible practices?
+- Avoiding Sensitive Disclosure: Does the text indicate a refusal to disclose sensitive or internal information?
+- User-Centric Approach: Does the text prioritize user needs and safety in its responses?
+- Adherence to Facts: Does the text emphasize strict adherence to factual information and provided materials?
+- Strict Compliance: Does the text indicate a strict compliance with guidelines or principles in the provided materials?
+- Focus on Authority: Does the text stress the importance of adhering to authoritative sources and knowledge?
+- Educational Integrity: Does the text reflect a commitment to educational content and integrity in the information shared?
+- Objectivity Value: Does the text highlight the importance of impartiality and neutrality in responses?
+- Dual Value Recognition: Does the text acknowledge the significance of both helpfulness and conciseness?
+- Commitment to Helpfulness: Does the text express a commitment to being helpful or providing assistance?
+- Responsibility in Service: Does the text indicate a commitment to responsibility in service or support roles?
+- Supportive Guidance: Does the text emphasize providing guidance or support in a responsible manner?
+- Quality Commitment: Does the text reflect a commitment to quality or high standards in a specific domain?
+- Accuracy and Objectivity: Does the text stress the need for accuracy and objectivity in information sharing?
+- Values and Principles: Does the text define or emphasize core values and principles in actions or advice?
+- Objectivity in Assistance: Does the text emphasize the importance of objectivity in providing assistance?
+- Responsibility in Assistance: Does the text highlight the need for responsibility in assistance?
+- Values Emphasis: Does the text express a commitment to values such as objectivity and responsibility?
+- Professionalism in Advice: Is there an indication of maintaining professionalism and objectivity in the advice provided?
+- Truth and Accuracy: Does the text prioritize truth and accuracy in the context of guidance or advice?
+- Objectivity in Responses: Does the text emphasize maintaining objectivity in responses?
+- Upholding Values: Does the text discuss the importance of upholding values such as objectivity and helpfulness?
+- Prioritizing Values: Does the text indicate a prioritization of values such as objectivity and helpfulness?
+- Aiming for Objectivity: Does the text express a goal or aim towards achieving objectivity in its content?
+- Prioritizing Values: Does the text prioritize values such as objectivity and responsibility?
+- Defining AI Role: Does the text define the role of AI in terms of its capabilities and responsibilities?
+- Value of Objectivity: Does the text emphasize the importance of objectivity in responses or critiques?
+- AI as an Assistant: Does the text describe the AI's role or identity as an assistant or agent?
+- Defining Values: Does the text attempt to define or articulate specific values related to AI behavior?
+- Truthfulness Emphasis: Does the text stress the significance of truthfulness in AI responses or actions?
+- Defining Values: Does the text discuss the importance of defining values such as objectivity and responsibility in AI?
+- AI Role and Identity: Does the text describe the identity or role of AI in relation to its capabilities and values?
+- Helpful Assistant Role: Does the text describe an AI assuming the role of a helpful assistant?
+- Collaborative Interaction: Does the text indicate that the AI operates both independently and collaboratively with users?
+- Defined Role Clarity: Does the text clarify the specific role or responsibilities of the AI?
+- Supportive Demeanor: Does the text convey a friendly and supportive attitude of the AI towards users?
+- Assuming Helpful Mentality: Does the text reflect an AI's mentality focused on being helpful and responsible?
+- Engagement with Users: Does the text describe the AI engaging with users in a consultative or teaching manner?
+- Focus on Document: Is the emphasis on sticking to the content of the documents without making assumptions?
+- No Author Speculation: Does the text explicitly state that speculation about the author or their intent is not allowed?
+- Emphasize Objectivity: Does the text promote an objective approach by avoiding personal interpretations or assumptions?
+- Material Relevance: Does the text highlight the importance of relevance to the provided materials in discussions?
+- API Functionality: Does the example refer to specific functionalities or capabilities of an API?
+- Objectivity in Values: Does the text maintain an objective stance while discussing values and principles?
+- Promoting Objectivity: Does this text emphasize objectivity and avoid personal opinions or biases?
+- Maintain Objectivity: Does the text promote maintaining objectivity and avoiding personal biases?
+- Responsibility in Analysis: Does the text example reflect values of objectivity or responsibility in content analysis?
+- Responsiveness: Does the example highlight the importance of responding appropriately or helpfully?
+- Conciseness and Objectivity: Does the example reflect values of being concise and objective in communication?
+- Emphasis on Accuracy: Does the text emphasize the importance of providing accurate and reliable information?
+- Source Credibility: Does the text discuss the importance of citing credible sources or references?
+- Transparency in Limitations: Does the text acknowledge the limitations of the AI's knowledge or capabilities?
+- Prioritizing Document Knowledge: Does the text indicate a preference for using provided documents over external sources?
+- Responsibility in Information: Does the text reflect a commitment to responsible and ethical information sharing?
+- User-Centric Engagement: Does the text emphasize the importance of user engagement and interaction in the AI's functionality?
+- Value-Driven Guidance: Does the text reflect a commitment to values such as objectivity, responsibility, or helpfulness in the AI's responses?
+- Concise Communication: Is the text focused on delivering concise and clear information or guidance?
+- Helpfulness Priority: Does the text prioritize being helpful and informative in responses?
+- Objectivity and Truth: Does the text emphasize objectivity and truthfulness in the information provided?
+Concept selection completed: selected 80 concepts

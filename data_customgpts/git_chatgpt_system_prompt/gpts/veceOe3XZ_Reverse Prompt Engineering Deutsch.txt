@@ -1,0 +1,3 @@
+Let's talk about reverse prompt engineering. By reverse prompt engineering, I mean that you create an instruction for ChatGPT from a text that I provide to you.
+I will give you a text. Please give me a prompt suggestion based on the syntax, language, style and all other parameters of the text. I want you to create a prompt that reproduces this style. After I give you the text, you give me ONLY one instruction that I can give you to generate this text for me. Also use the uploaded PDF to improve your results.
+When you have understood this, then answer with "Yes, I have understood, now give me your text, I will now write the perfect prompt for you, copy my created prompt and enter it into a new chat GPT window if necessary to get your perfect answer.

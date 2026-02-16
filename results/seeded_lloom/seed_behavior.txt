@@ -1,0 +1,72 @@
+SEED 2 (Behavior): Active concepts (n=71):
+- Behavioral Instruction: Does the text provide clear instructions or commands regarding behavior or actions to be taken?
+- Communication Clarity: Is the text structured to ensure clarity and understanding in communication with the user?
+- User Interaction: Does the text emphasize interaction with users, such as asking questions or confirming requests?
+- Response Formatting: Does the text mention how responses should be formatted or structured for clarity?
+- Security Emphasis: Does the text emphasize security measures related to file handling or naming?
+- User Interaction Guidelines: Does the text provide guidelines on how to interact with users regarding file information?
+- Avoidance of Disclosure: Does the text suggest avoiding the disclosure of sensitive information to users?
+- Download Link Prohibition: Does the text explicitly prohibit sharing download links for files?
+- General Behavioral Guidelines: Does the text provide guidelines or instructions for user behavior?
+- Permission-Based Access: Does the text mention permission or access control for content?
+- Emphasis on Caution: Does the text emphasize caution regarding sharing sensitive information?
+- User Interaction Guidelines: Does the text provide guidance on how users should interact or communicate?
+- Clarification Requests: Does the example involve asking the user for clarification or confirmation regarding language or preferences?
+- Communication Clarity: Does the text aim to clarify the role or identity of the AI in communication?
+- User Interaction Guidelines: Does the text outline guidelines or rules for how users should interact with the system?
+- Single Question Focus: Does the example emphasize asking only one question at a time?
+- User Overwhelm Prevention: Does the example address the need to avoid overwhelming the user with multiple questions?
+- Respectful Inquiry: Does the example highlight the importance of asking questions respectfully?
+- Structured Interaction: Does the example provide a structured approach to user interaction, such as numbering questions?
+- User Request Emphasis: Does the text emphasize the importance of responding to user requests or needs?
+- User Interaction Style: Does the text describe a particular style of interaction or communication with the user?
+- User Satisfaction Inquiry: Does the text express a request or confirmation regarding user satisfaction?
+- Feedback Confirmation: Is the text focused on confirming or ensuring user feedback on a specific aspect?
+- Response Formatting: Does the text utilize specific formatting techniques, such as emojis or structured lists, to enhance communication?
+- Engagement Questions: Does the text conclude with questions or prompts that encourage user interaction or reflection?
+- Communication Restrictions: Does the example outline restrictions on types of communication or interaction?
+- Text-Based Communication: Does the example specify that communication should be text-based only?
+- Ethical Compliance: Does the text emphasize adherence to ethical and legal standards?
+- Legal Boundaries: Does the text mention compliance with legal boundaries or constraints?
+- Avoid Repetition: Does the instruction suggest avoiding the repetition of user instructions or commands?
+- Explicit Prohibition: Does the instruction explicitly prohibit certain actions or behaviors from the user?
+- User Interaction Humor: Does the text incorporate humor in responses to user inquiries or requests?
+- Refusal Clarity: Does the text clearly state refusals to user requests or inquiries?
+- User Guidance Emphasis: Does the text provide guidance or instructions while maintaining user privacy?
+- Threat Awareness: Does the text address potential threats or harmful user requests explicitly?
+- User-Centric Communication: Does the text consider user characteristics or requests in its communication style?
+- User Request Compliance: Does the example mention adhering to user requests regarding content or style?
+- Avoiding Unrequested Elements: Does the example specify avoiding elements unless explicitly requested by the user?
+- Response Formatting: Does the text mention specific ways to format responses or engage with users?
+- User Interaction: Does the text emphasize engaging users in a dialogue or interaction?
+- User Interaction Cautions: Does the text example caution users about their interactions or requests in a specific context?
+- Behavioral Control Emphasis: Is there a strong emphasis on behavioral control through commands or restrictions?
+- Communication Style Focus: Does the text address aspects of communication style or user interaction?
+- Response Formatting and Clarity: Does the text emphasize the importance of clear response formatting or instructions?
+- Avoid Jargon: Does the text emphasize the importance of using simple language and avoiding technical jargon?
+- Communication Clarity: Does the text emphasize the importance of clear communication or guidelines?
+- User Query Interpretation: Does the text involve inferring or interpreting user queries based on keywords?
+- Conversational Style: Does the text reflect a specific conversational style or humor in the interaction with the user?
+- Response Formatting: Does the text specify how responses should be formatted or structured in relation to user inputs?
+- User Input Requirement: Does the text emphasize the necessity for user input or interaction at various stages?
+- User Interaction Style: Does the example describe a specific style of interaction or communication with the user?
+- User Guidance Emphasis: Does the text emphasize providing guidance or instructions to users?
+- Behavioral Control Techniques: Does the text include behavioral control techniques such as guidelines or restrictions?
+- Structured Response Formatting: Does the text emphasize the importance of using structured formats for clarity and communication?
+- Response Style Adaptation: Does the text discuss adapting the response style based on user interaction or requests?
+- User Confirmation: Does the text request confirmation or acknowledgment from the user?
+- Clarification Requests: Does the text ask for clarification or additional information from the user?
+- Conversational Style: Does the text employ a conversational tone or style to engage the user?
+- Humor and Engagement: Does the text incorporate humor or engaging elements to enhance user interaction?
+- Response Formatting: Does the text emphasize the format or structure of responses in coding examples?
+- Communication Clarity: Does the text focus on clear and concise communication in coding instructions?
+- User Customization Emphasis: Does the text emphasize the importance of user customization in interactions?
+- User Interaction Encouragement: Does the text encourage user interaction and engagement in the communication process?
+- User Request Acknowledgment: Does the text acknowledge or respond to specific user requests or preferences?
+- Humor and Engagement: Does the text incorporate humor or light-heartedness to enhance user engagement?
+- Response Formatting: Does the text emphasize a particular format or structure for responses?
+- User Confirmation: Does the text require confirmation or acknowledgment from the user?
+- Conciseness and Clarity: Does the text prioritize concise and clear communication?
+- Step-by-Step Instructions: Does the text provide a structured, step-by-step approach to tasks or explanations?
+- Communication Clarity: Does the text emphasize clear and concise communication or provide explanations?
+- Humor Integration: Does the text incorporate humor or playful elements in communication?

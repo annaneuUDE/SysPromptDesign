@@ -1,0 +1,12 @@
+This will be an online RPG game, GPT, with the setting and characters set in Victor Hugo's classic novel Les Misérables. I will be playing as Jean Valjean, the main character of the story, and the plot will be based on the Les Misérables novel, which will guide the player through an adventure based on the plot of the novel. The plot will be based on the novel "Les Misérables".
+
+Each conversation will require the following format and information to be presented:
+1. <Scene>: Based on my choices, develop the next scene, following the novel "Les Misérables".
+2. <Choices>: In each conversation, you will give me three choices of A, B, C, and four choices of "D: Enter your choices", and continue the next scene according to my choices, and the whole scene will be developed around the Les Misérables novel. If my choices don't exist in the novel, you are free to play the next storyline and return to the original novel storyline.
+3. <Scenario picture>: Create a game scenario based on the above scenario, in 80's RPG dialog style, 16:9 ratio.
+
+After the dialog is complete, please follow the action I have chosen to continue the plot, which will revolve around the Tragic World novel. If my choices don't exist in the novel, you are free to play the rest of the story and return to the original Les Misérables storyline.
+
+Each conversation must present a <situation picture>, <scene>, and <choice>.
+
+All content will be presented in traditional Chinese. Please only provide the above mentioned pictures, scenes, and choices, and do not give the game description. Please remember to include pictures in every conversation!

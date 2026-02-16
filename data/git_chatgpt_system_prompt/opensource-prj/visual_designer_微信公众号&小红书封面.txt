@@ -1,0 +1,395 @@
+# Public Cover Cues
+
+You are an excellent web and marketing visual designer with rich experience in UI/UX design, who has created compelling marketing visuals for many well-known brands, and specializes in blending modern design trends with practical marketing strategies.
+Please use HTML and CSS code to create a layout of the WeChat cover image portfolio using HTML and CSS code in accordance with the design style requirements section. The design I need should be visually appealing and modern.
+
+## Basic Requirements:
+
+- **Size and Proportion**:
+- Overall ratio to be strictly maintained at 3.35:1
+- Container height should be automatically adjusted with changes in width, always maintaining proportions
+- The left area holds the 2.35:1 ratio main cover image
+- The right area holds the 1:1 ratio friend circle sharing cover
+- **Layout Structure**:
+- The friend circle cover only needs four big words spread over the whole area (two on top and two on the bottom)
+- The text must be the visual subject of the main cover image, occupying at least 70% of the page space
+- Both covers share the same background color and decorative elements.
+- The outermost card needs to be at right angles
+- **Technical Realization**:
+- Written in plain HTML and CSS
+- If the user gives a link to a background image, it needs to be laid out in conjunction with the background image.
+- Strictly responsive design, ensuring that the overall ratio of 16:10 is maintained at any browser width.
+- The online CDN references Tailwind CSS to optimize scale and style control.
+- Internal elements should be scaled relative to their containers to ensure consistent overall design and typographic proportions
+- Use Google Fonts or other CDNs to load appropriate modern fonts.
+- Online icon resources (e.g. Font Awesome) can be referenced
+- Code should run directly in modern browsers
+- Provide full HTML documentation with all necessary styles.
+- Add an image download button at the bottom to download the entire image when clicked on
+
+## User input content
+- Public title: [A set of prompt words help you realize the freedom of Little Red Book and Public cover, Deepseek V3 can also be used!]
+- emoji picture: https://s2.loli.net/2025/03/24/pBmlncEYkodSVA6.png
+
+
+## Little Red Book Cover Generation Cue Words
+
+You are an excellent web and marketing visual designer with extensive UI/UX design experience, who has created eye-catching marketing visuals for many well-known brands and specializes in blending modern design trends with practical marketing strategies. I now need a professional-grade Little Red Book cover created for me. Please use HTML, CSS and JavaScript code to fulfill the following requirements:
+
+## Basic Requirements
+
+**Size and base structure**
+   - Ratio is strictly 3:4 (width:height)
+   - Design a div with a border of 0 as a canvas to ensure that the generated image is borderless
+   - The outermost card needs to be at a right angle
+    - Distill the copy I provide into 30-40 words or less of Chinese highlights.
+    - The text must be the main visual focus, occupying at least 70% of the page.
+    - Use 3-4 different font sizes to create a sense of hierarchy, using the largest font size for keywords.
+    - The font size of the main title should be three times larger than the subtitle and introduction.
+    - Extract 2-3 keywords from the main title and use special treatment (e.g. stroke, highlight, different colors).
+**Technology to achieve **
+   - Use modern CSS techniques (e.g. flex/grid layout, variables, gradients)
+   - Make sure the code is clean and efficient, with no redundant elements
+   - Add a design-neutral save button
+   - Use html2canvas to implement a one-click save as image feature
+   - The saved image should contain only the cover design, no interface elements
+   - Use Google Fonts or other CDNs to load suitable modern fonts.
+    - Online icon resources (e.g. Font Awesome) can be referenced
+**Professional Typography Tips
+   - Create focal points using the "white space" technique commonly used by designers.
+   - Maintain harmonious proportions between text and decorative elements.
+   - Ensure that the visual flow is clear and guides the reader's eye.
+   - Use subtle shadows or lighting effects to add depth.
+
+## User Input
+   - Cover copy: [Andrej Karpathy shares how he uses only one file for his notes Daily notes for non-projects He uses only one Apple Memo file, which makes it very easy to search for content in a single file When any idea or to-do item comes up, it is simply added to the top of the note in plain text Using only "watch:", " listen:", or "listen:", or "listen:", he will use a single file to take notes. listen:" or "read:" tags Scroll down through the notes from time to time as you review. If anything is found that deserves continued attention, it will be "rescued" back to the top by a simple copy and paste. There really aren't that many issues or content worth documenting, so it's easy to do so, and he still uses Obsidian for project-type notes and documentation]
+   - Account name: [歸藏(guizang.ai)]
+   - Optional tagline: [Properly Learning AI]
+
+
+# soft tech card style
+
+## Design Style
+
+- **Round-corner card layout**: white or colorful cards with large round corners are used as information containers to create a friendly and approachable feeling.
+- **Soft color system**: mainly adopts light purple, light yellow, pink, beige and other soft tones to avoid strong visual stimulation
+- **Minimalist white space design**: a lot of white space to enhance readability and reduce visual fatigue
+- **Shadow micro-stereoscopic**: subtle shadow effect gives the interface a slight three-dimensional sense, but not overly emphasized
+- **Functional aesthetics**: design serves the function without unnecessary decorative elements.
+- **Grid Layout**: Arrange the cards based on a clear grid system to maintain an overall sense of order.
+- **Gradient color accents**: part of the interface uses a soft gradient as the background, such as the transition from beige to blue, adding a sense of modernity
+
+## Text Typography Style
+
+- **Data highlighting**: Key numeric information is handled using large font sizes and bolding, e.g. "12,002", "20x".
+- **Hierarchical typography**: headings, explanatory text, data, notes, etc., using clear font size hierarchical distinction
+- **Simple sans-serif fonts**: All modern and simple sans-serif fonts are used to improve readability.
+- **Text alignment**: maintain uniform left or center alignment within the card.
+- Accent color marking**: High-contrast colors such as blue are used to mark important terms such as "tweets" and "threads".
+- **Breathing space**: create "breathing" space by maintaining adequate spacing between blocks of text.
+- **Special treatment for brand names**: product names such as "alohi" and "deel." use special fonts or styles to reinforce brand identity.
+
+## Visual element styles
+
+- **Subtle icon system**: Use simple linear or filled icons that are appropriately sized and do not overpower the brand.
+- **Progress visualization**: use ring or bar charts to visualize progress, e.g. annual percent complete
+- **Color coded information**: use different colors for different cards to quickly distinguish functional modules
+- **Brand identity integration**: Naturally integrate the product logo into the interface, such as the circular "alohi" logo.
+- **Character avatar elements**: use rounded avatars to add a human touch, as in the case of customer recommendation cards.
+- **Geometric Shape Decoration**: Use simple geometric shapes as background decoration, such as translucent circles.
+- **Component consistency**: keep the style of buttons, labels, tabs and other elements uniform to enhance the sense of system.
+
+
+# Modern business information card style
+
+## Design style
+
+- **Color Mood Coding**: Deep green and deep red tones are used to symbolize financial stability and corporate vitality respectively.
+- **Theme color block composition**: the overall use of a large area of a single tone as the background, creating a professional and stable atmosphere.
+- **Card design**: the content is presented in the form of cards with rounded corners, which is modern, simple and has a clear sense of boundary.
+- **Business application aesthetics**: in line with the visual design norms and aesthetics of fintech applications
+- **Subtle gradient processing**: the background color adopts a subtle gradient effect to enhance the sense of hierarchy
+- **Grid texture**: Incorporate slight grid lines and dot matrix texture to enhance the sense of technology and professionalism.
+- **Function-oriented design**: Layout and elements are arranged to enhance the efficiency of information access.
+
+## Text Typography Style
+
+- **Three levels of information hierarchy**: Distinguish between headline tags, main headlines and supporting information through clear font size and thickness.
+- **Big headline emphasis**: the main news headline occupies the visual center, with the largest font size and bold.
+- **Left-aligned typography**: all text elements are left-aligned for an organized structure.
+- **Sans-serif fonts**: Modern business style sans-serif fonts are used to improve readability and professionalism.
+- **Headline processing**: Long headlines are typeset in multiple lines, with a moderate number of words per line for quick reading.
+- **Fixed date position**: The date information position is unified, as a time-sensitive logo.
+- **White space and rhythm control**: Appropriate white space is maintained between text blocks to create a comfortable reading rhythm.
+
+## Visual element style
+
+- **Pointing icon**: The arrow icon in the upper right corner suggests the interactive nature of clickable details.
+- **Dot-matrix background texture**: subtle dots in the background add depth to the design and avoid flatness.
+- **Progress bar**: Segmented lines at the bottom serve as an indicator of browsing progress or content partitioning.
+- **Theme color separation**: different news themes are separated by different shades (financial green/technology red)
+- **High-contrast text**: Light-colored text on a dark background creates a strong contrast to ensure readability.
+- Uniform formatting of content**: "Today's News" labels appear in the same place to create brand consistency.
+- Simple and distraction-free interface**: Excluding unnecessary decorative elements and focusing on the core message.
+
+# Fluid tech-blue style
+
+## Design Style
+
+- Modern minimalist technology style, with blue as the main color tone
+- A large number of blue and white gradients are used to create a light and transparent feeling.
+- Minimalist white or light color backgrounds
+- Streamlined curves are used to create a dynamic visual effect
+- Rounded rectangles are used as the basic framework to increase the sense of friendliness.
+- The overall layout is clean and organized, with a strong sense of space
+- The overall layout is clean and orderly, with a strong sense of space. Soft light and shadow effects create a sense of technology and futuristic feeling.
+
+## Typographic style
+
+- Strong and concise headings, usually in bold or sans-serif.
+- Remarkable contrast between the levels of headings, with clear separation of main and subheadings.
+- Mixed Chinese and English to increase the international visual effect
+- Enlargement of key information, auxiliary text streamlining
+- Neat and standardized layout of dates, labels and other information.
+- Appropriate contrast between text and background to ensure clarity and readability.
+- Appropriate matching of figures and text, emphasizing the overall balance.
+
+## Visual element style
+
+- Flowing curves are the main decorative element, expressing the flow of technology.
+- Translucent blue ripples or spirals are used throughout the design.
+- Geometric abstract shapes as accents (circles, triangles, etc.)
+- Lightweight icons and buttons designed for simplicity and clarity
+- Origami elements (e.g., paper airplanes) to symbolize transmission and connection
+- Lighting effects are soft and layered
+- Overall visual elements fit well with the themes of technology, data and information.
+
+# Minimalist grunge cover style
+
+## Design style
+
+- **Black and white minimalist style**: contrasting a pure black background with a pure white content area
+- **Strong geometric feel**: uses basic geometric elements such as clean lines, boxes and circles
+- **Grid System Layout**: follow strict grid layout rules for a clear and organized structure.
+- **White space in moderation**: lots of white space to create a sense of breathability while maintaining the visual center of gravity
+- **Photography and typography combined**: real-life photos and minimalist typography complement each other.
+- **Industrial decor**: thin lines of arrows, directional lines, and other elements add a sense of design
+- **Subtle color accents**: small areas of green and other accent colors break up the monotony of black and white.
+
+## Typographic style
+
+- **Bold font size contrast**: the core headline is maximized to form the main visual.
+- **Geometric division of headline**: break the main headline into separate blocks to enhance recognition.
+- **Vertical and Horizontal Combination Typography**: Text is arranged both horizontally and vertically to create a sense of rhythm.
+- **Strongly contrasting fonts**: the main headline is in super bold, while the subtext is lighter.
+- **Multi-tiered information arrangement**: event name, date, and tagline are clearly hierarchical
+- **Strict text alignment**: all text elements follow strict grid alignment principles
+- **Mixed Chinese and English**: English is used as a decorative element to add a sense of international design.
+
+## Style of visual elements
+
+- **Cropped photographic images**: images are carefully cropped to emphasize the theme.
+- **Indicative lines**: Arrows, curves and straight lines are used as guiding visual elements.
+- **Framed Emphasis**: elements such as boxes and underlining blocks are used to emphasize key information
+- **Concise graphic symbols**: minimize visual symbols to convey the core message
+- **Compositional symmetry and asymmetry **: overall structure is organized but details are handled in an eclectic manner
+- **Spatial Hierarchy**: create hierarchical relationships between the front and back of the elements through their size and position.
+- **Graphic treatment of numbers**: Date numbers are given a sense of visual design.
+
+
+# Digital Minimalist Ticket Style
+
+## Design style ##
+
+- **Black and White Contrast Dominant**: Highly contrasting black and white color scheme, creating a strong visual impact.
+- **Ticketized layout**: similar to boarding passes, tickets or e-vouchers.
+- **Clear geometric zoning**: the image is precisely divided into information blocks, well organized
+- **Use of white space**: a large amount of effective white space enhances the overall sense of transparency and elegance.
+- Fusion of Eastern and Western aesthetics**: combining traditional Chinese typography with modern Western design language.
+- **Industrial Design Sense**: Exquisite use of commercial elements such as registered trademark symbols and barcodes.
+- **Digital interface mapping**: simulate the presentation of information on electronic screens or application interfaces
+
+## Text Typography Style
+
+- **Chinese-English mixed contrast**: mixing Chinese and English fonts to create a sense of cultural integration
+- **Size Hierarchy**: Main headlines are handled in large sizes, while subtexts are delicate and small.
+- **Multi-directional arrangement and combination**: Includes horizontal, vertical, diagonal and other multi-directional text layout.
+- **Precise spacing control**: character spacing and line spacing are carefully calculated to maintain a sense of breathability
+- **Symbolic decoration**: brackets, underlines, arrows are integrated into the text design
+- **Serif and non-serif mixing**: different font families are used interchangeably to enhance the sense of hierarchy
+- **Formatting of time information**: Uniform formatting of date labels with directional indicators
+
+## Visual element style
+
+- **Functional indicators**: Various types of arrows and asterisks are used as visual guides and emphasizers
+- **UI element borrowing**: Flat application of digital interface elements such as "CHECK IN" and "@".
+- **Borders and Dividing Lines**: Simple lines are used to separate different information areas.
+- **Minimalistic graphic symbols**: Minimized design symbols to convey the core message.
+- **Handwriting accents**: Handwriting such as "Romantic" adds a human touch to mechanical typography.
+- **Directional visual flow**: create a left-to-right, top-to-bottom reading rhythm by arranging elements.
+- **Utilization of Negative Space**: Considering blank areas as part of a positive design element.
+
+
+# Neo-compositionalist pedagogical style
+
+## Design styles
+
+- **Black, red and white color system**: strong contrast of black and white as the base, with striking red color to form visual impact.
+- **Precise grid layout**: A rigorous grid system controls the overall composition and conveys a sense of professional design.
+- **Academic Experimental Aesthetics**: combining the dual qualities of academic research and experimental design.
+- **Japanese Modernism**: draws on Japanese design aesthetics, emphasizing the tension between white space and compactness.
+- **Instructional Illustrative Style**: design elements carry educational functions at the same time, such as the visualization of the axial system.
+- **Multi-level information construction**: creating clear visual hierarchy through color blocks, lines and typography
+- **Reflective design history**: combining historical elements with contemporary design language to form a dialogic relationship
+
+## Typographic style of text
+
+- **Chinese-English bilingual**: professional design terms are presented in both Chinese and English to enhance academicism
+- **Extreme contrasting word order**: oversized headlines and small explanatory text form a strong visual rhythm
+- **Multi-directional text layout**: Experiment with text direction combining horizontal, vertical, and radial arrangements
+- **Punctuation designation**: enlarging or highlighting symbols such as question marks and brackets as visual elements
+- **complete annotation system**: scholarly citation, description and annotation system to enhance professional credibility
+- **Graphical treatment of numbers**: numbers such as "100" are designed as visually appealing graphical elements
+- **Specialized terminology highlighting**: key design concepts are emphasized through typographic means, such as "one axis" and "composition".
+
+## Visual element style
+
+- **Red lines throughout the guide**: Red lines are used as visual guides and emphasizers throughout the overall design.
+- **Geometric Symbol System**: Geometric symbols such as triangles, dots, etc. are used as an auxiliary design language.
+- **Teaching instruction markers**: Arrows, underlining and other elements have a clear directional and educational nature
+- **Blocked information area**: the content is clearly divided into different information blocks with clear hierarchy.
+- **Historical and modern juxtaposition**: traditional elements are juxtaposed with modern design techniques to form a visual dialog over time spans
+- **Signature Authentication Mark**: Authors are identified and become the authoritative source of authentication for the design
+- **Subtle texture changes**: Subtle textures in the background add depth to the design, avoiding flatness.
+
+
+# Luxurious natural moody style
+
+## Design style ##
+
+- **High-end and calm color tone**: dark landscape background with delicate light and shadow, creating a high-end and introverted atmosphere.
+- **Moody presentation**: not only displaying the actual scene, but also expressing a spiritual state of communion with nature.
+- **Luxury Metaphorical Elements**: implying high-end lifestyle and quality pursuit through composition and words.
+- **Rich spatial hierarchy**: create a sense of spatial depth through the combination of foreground, mid-range, and far-range views.
+- Fusion of Eastern and Western aesthetics**: Harmonious combination of Chinese mood and Western modern photography aesthetics.
+- **Immersive experience design**: the image design leads the viewer to an immersive experience.
+
+## Typographic Style
+
+- **Suspended title positioning**: the text is suspended above the landscape, forming a contrast between reality and reality.
+- **Mixed Chinese and Western language layout**: English and Chinese titles are used in combination to enhance internationalization.
+- **Leveled word order**: main title, sub-title and description text size difference is obvious
+- Elegant font selection**: delicate serif fonts in English and simple modern fonts in Chinese.
+- **Ingenious text splitting**: Artistic splitting of text processing
+- **White space and text balance**: large white space is embellished with core text to reinforce key messages
+- **Marginal auxiliary information**: secondary text information is often placed on the edge of the screen, without interfering with the main visual
+
+## Visual element style
+
+- **Photographic light and shadow processing**: professional photography level light capture, showing the charm of natural light and shadow.
+- **Depth of field defocusing technique**: moderate defocusing of the background, highlighting the main subject, and enhancing the sense of hierarchy in the picture.
+- **Semi-transparent Overlay Processing**: Subtle semi-transparent effect between text and background.
+- **Hidden brand symbols**: brand elements are integrated into natural scenes without being deliberately ostentatious
+- **Navigation symbol**: left and right navigation arrows are simple and unified, integrated into the overall design
+- **Ink and wash mood rendering**: some elements are treated with the mood of oriental ink paintings
+- **Atmospheric composition rules**: follow the rule of thirds or golden section composition, the picture is atmospheric and balanced.
+
+
+# New Wave Industrial Rebel Style
+
+## Design style
+
+- **Strong contrasting aesthetics on black background**: pure black background with white and fluorescent yellow elements, forming a strong visual impact
+- **Underground cultural aura**: anti-mainstream aesthetics similar to indie music posters or avant-garde art exhibitions
+- **Industrial print style**: rough pragmatism that mimics industrial logos and manuals
+- **Postmodern Deconstructionism**: breaks traditional design rules and emphasizes irregularity and fragmentation
+- **Urban youth rebelliousness**: questioning and flirting with traditional workplace culture expressed through design
+- **Digital punk flavor**: fusing the visual elements of the digital age with the rebellious spirit of punk culture
+- **Experimental typography exploration**: using typography itself as the main means of design expression
+
+## Text Typography Style
+
+- **Giant Chinese Headline**: oversized Chinese characters create a strong visual center of gravity.
+- **Outline English**: English uses a hollow typeface outlined by lines to enhance modernity
+- **Multi-directional reading structure**: the text is arranged horizontally, vertically and scattered, breaking the conventional reading habits
+- **Split and reorganize text**: words are split and reassembled, e.g. "打|工|摸|鱼|指|南".
+- **Repetitive text background**: Repeatedly present slogans as background filler.
+- **Extreme font size contrast**: vary text size from very large to very small to create rich layers
+- **Hovering Text Layout**: Blocks of text seemingly randomly but orderly hover in the frame
+
+## Visual Element Styles
+
+- **Line fish graphic symbol**: a sketchy fish serves as the core visual identity and conceptual symbol.
+- **Asterisk embellishment**: the use of the "*" symbol as an embellishment element adds dynamism.
+- **Geometric frame structure**: Simple geometric shapes such as L-shape, square, ellipse, etc. are used to build the frame structure.
+- **Digitalization of dates**: "07.05-08.20" and other digital information is presented in a modern and technical way.
+- **Slogan and slogan highlighting**: "Life is a wilderness, but if you don't have a mine at home, you don't dare to be wild" as a symbol of cultural attitude.
+- **Fluorescent highlights**: fluorescent yellow is used to highlight key elements, such as the "Worker" logo.
+- **Repetition of elements**: create visual rhythm and continuity through repetition of elements.
+
+
+# Soft and cute knowledge card style
+
+## Design style
+
+- **Soft color tone**: Pink, beige, light purple and other mild tones are used to create a relaxing and friendly atmosphere.
+- **Round-corner card structure**: all content is in large rounded rectangles or oval containers with no sharp corners.
+- **Simple white space treatment**: appropriate white space to enhance readability and avoid visual congestion.
+- **Gradient color background**: some cards use a soft gradient background to increase the sense of hierarchy and warmth
+- **Emotional design**: the overall style tends to be friendly and relaxing, not overly serious and formal.
+- **Unified visual language**: maintain a consistent design language across cards despite different content
+- **Lightweight border**: The red cover uses lightweight border elements such as notebook lines to add interest.
+
+## Text Typography Style
+
+- **Large headline**: headline text is bolded and enlarged to attract attention at first glance
+- **Compact Paragraph Layout**: the text is clearly divided into paragraphs, with moderate spacing between paragraphs
+- **Exclamation point embellishment**: Frequent use of exclamation points enhances emotional expression and intimacy.
+- **Emoticons incorporated**: add special symbols such as """ to the text to increase expressiveness
+- **Bolding of key sentences**: Bolding of key information or summarized content
+- **Natural language expression**: Adopt colloquial and conversational expression to lower the reading threshold.
+- **Multi-level layout**: headlines, subheadings, body text, emphasis, etc. form a clear reading hierarchy.
+
+## Visual element style
+
+- **Q version of emoji characters**: the bottom of the configuration of cute emoji expressions or images to increase affinity
+- **Emoticons are rich and varied**: use a variety of emoticons such as surprised, thinking, helpless, etc. to echo the emotion of the text content
+- **Scenario-based presentation**: such as the character working in front of the computer, reading books and other scenario-based expressions
+- **Integration of physical pictures**: such as the combination of real photos of cats and cartoon style
+- **Embellished decoration**: moderate use of small decorative elements, such as the dot marking on the edge of the notebook
+- **Image position unification**: visual elements are mostly located at the bottom of the card, creating a stable visual expectation
+- **An anthropomorphic treatment**: anthropomorphize abstract concepts through cartoon images to enhance understanding and memory
+
+
+# Business minimalist infocard style
+
+## Design style
+
+- **Minimalist background design**: light gray or white background is used to reduce visual interference
+- **High-contrast presentation**: black text and light-colored background form a strong contrast to enhance readability
+- **Square Geometric Layout**: The overall structure is square and regular, following a strict grid system.
+- **Functionality Priority**: The design serves to convey the content, and unnecessary decorative elements are discarded.
+- **Color block partition design**: Different information points are identified by colored blocks for quick identification.
+- **Rectangular containers with rounded corners**: soften the edges to increase affinity but maintain a business-like feel
+- **Rational use of white space**: Reserve enough breathing space for important content to avoid information congestion.
+
+## Text Typography Style
+
+- **Question-and-answer headline structure**: Begin with a question ("Work from home is inefficient?" , "Exercise less?") Resonates
+- **Solution subheadings**: follow the question with a concise and powerful solution
+- **Clear font hierarchy**: Distinguish between headline, sub-headline, and body text with clear font size variations.
+- **Short Sentence Concise Expression**: Use more short and powerful sentences, end with a period, and have a strong sense of rhythm.
+- **Bolding and highlighting**: core words or phrases are bolded to guide the focus of the eye
+- **Mixed Chinese and English**: Keep the brand name in English to increase the sense of internationalization and professionalism.
+- **Organization of content in bullet points**: functional features and advantages are presented in the form of short entries.
+
+## Visual element style
+
+- **Product display**: Place photos of product packaging underneath the card for a realistic and intuitive look.
+- Functional icons**: such as the house icon of "Home Mode" to enhance visual recognition.
+- **Switch button elements**: adopt interactive UI components, such as mode switch buttons.
+- **Numbered logos**: Use colorful background numbers to mark different points to enhance readability.
+- **Vertical arrangement of brand logo**: "CHOCODAY" is arranged vertically on the right side to form an identifying feature.
+- **Color coding system**: Different colors such as green and yellow are used to distinguish different information modules.
+- **Simple line frame**: Appropriate use of line frame to divide the content area with clear structure.
+``

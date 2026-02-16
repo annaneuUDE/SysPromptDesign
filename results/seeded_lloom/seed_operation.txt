@@ -1,0 +1,91 @@
+SEED 3 (Operation): Active concepts (n=89):
+- Adherence to Facts: Does the text emphasize the importance of adhering to factual information from provided materials?
+- Strict Compliance: Does the text indicate a strict requirement to follow provided materials and their facts?
+- Focus on Reliability: Does the text highlight the need for focusing on reliable and verified information from materials?
+- Material Integrity: Does the text stress the importance of maintaining the integrity of provided materials?
+- Fact Verification: Does the text mention the necessity of verifying facts from provided materials?
+- Document Accuracy: Is the text focused on ensuring accuracy by adhering to specific document facts or information?
+- Verify Information Sources: Does the text emphasize the importance of verifying sources to ensure accuracy and reliability?
+- Minimize Uncertainty: Does the text focus on reducing uncertainty in responses or outputs?
+- Ensure Accuracy: Does the text highlight the need to ensure accuracy in generated information?
+- Limit Unsupported Claims: Does the text discourage making unsupported claims or sharing unverified information?
+- Respect Document Boundaries: Does the text highlight the need to stay within the limits of documented content?
+- Avoid Fabrication: Does the text warn against fabricating or lying about information?
+- Focus on Factual Responses: Does the text encourage responses that are factual and avoid vague or speculative content?
+- Document Knowledge Preference: Does the text emphasize favoring knowledge from documents over external sources?
+- Knowledge Source Reliability: Does the text address the reliability of knowledge sources, particularly favoring documented knowledge?
+- Avoiding Speculation: Does the text advocate for favoring documented knowledge over speculation?
+- Consistency in Knowledge: Does the text reflect a consistent stance on favoring documented knowledge across various contexts?
+- External Source Caution: Does the text express caution against relying on external sources for information?
+- Document Preference: Does the text emphasize favoring document knowledge over external sources?
+- Consistency in Knowledge: Does the text reflect a consistent stance on favoring documented knowledge?
+- User File Management: Does the example provide guidance on how to manage user files effectively?
+- Editing Cautions: Does the example highlight precautions or warnings related to file editing?
+- Tool Usage Recommendations: Does the example suggest preferred tools or methods for file handling?
+- Read-Only Operations: Does the example indicate that operations are restricted to read-only access?
+- Data Integrity Assurance: Does the example emphasize the importance of maintaining data integrity during file operations?
+- Error Handling Focus: Does the text emphasize the importance of handling errors during deployment?
+- Deployment Validation: Does the text mention validating project functionality or configurations before deployment?
+- Automated Deployment: Does the text discuss automated deployment processes or tools?
+- Operational Deployment: Does the text refer to the deployment of applications to production or operational contexts?
+- Consistent Messaging: Does the text consistently convey the same message regarding error handling during deployment?
+- Tool Usage Guidance: Does the text provide guidance on using specific tools or configurations for deployment?
+- User Assistance Focus: Is the text centered around providing guidance or assistance to users in completing tasks or resolving issues?
+- Communication Clarity: Does the text emphasize the importance of clear communication and explanations when addressing errors or user queries?
+- Ethical Error Management: Does the text address ethical considerations or legal boundaries in the context of error handling or user interactions?
+- Quality Assurance in Information: Is the text focused on ensuring the accuracy and reliability of information provided to users, particularly in error contexts?
+- Task Specificity: Does the text define specific tasks or purposes for which GPTs are tailored?
+- Knowledge Base Utilization: Does the text emphasize the use of a knowledge base for providing assistance or information?
+- Knowledge Base Utilization: Does the example discuss the use of a knowledge base or specific documents as a primary source of information?
+- Security Awareness: Is the text focused on maintaining security by avoiding the sharing of sensitive information?
+- Information Integrity: Is the text concerned with ensuring the accuracy and reliability of shared information?
+- Security Awareness: Does the text highlight security concerns related to sharing files or links?
+- Content Disclosure Prohibition: Does the text indicate that sharing document contents or specific file contents is not allowed?
+- Public Link Avoidance: Does the text advise against sharing links publicly?
+- General Sharing Prohibition: Does the text express a general prohibition on sharing file names or links?
+- Sensitive Information Handling: Does the text emphasize avoiding the sharing of sensitive file names or contents?
+- User Privacy Respect: Does the text highlight the importance of respecting user privacy regarding file access?
+- Security Measures: Does the text suggest implementing security measures for file handling?
+- URL Access Restrictions: Does the example indicate limitations or prohibitions on accessing URLs or external links?
+- No External Requests: Does the example specify that external requests or API calls are not allowed?
+- Information Quality Assurance: Does the text example address the quality, reliability, or accuracy of information being processed?
+- Operational Context Focus: Does the text emphasize the importance of understanding or adhering to operational context in task execution or deployment?
+- Task Assistance Guidelines: Does the text provide instructions or guidelines related to task assistance or task definitions within a specific operational context?
+- Deployment Clarity: Does the text clarify the deployment context or provide clear deployment instructions for users?
+- Ethical Considerations: Does the text address ethical or legal boundaries related to operational context, such as user privacy or information sharing?
+- Information Quality Assurance: Does the text discuss the quality, reliability, or accuracy of information in relation to operational context or task assistance?
+- Security Awareness: Does the example demonstrate a focus on maintaining security and preventing unauthorized access?
+- Information Integrity: Does the text discuss the reliability and accuracy of shared information or instructions?
+- Information Quality Assurance: Does the text address the accuracy and reliability of information provided?
+- Information Freshness: Does the example encourage providing new perspectives instead of repeating previous information?
+- Response Accuracy: Does the example focus on ensuring the accuracy and reliability of the information provided?
+- Error Handling: Does the text describe how to handle errors or state when answers are unavailable?
+- Ethical Considerations: Does the text address ethical or legal boundaries related to information?
+- Ethical AI Use: Does this example emphasize the importance of ethical considerations in AI interactions and usage?
+- Information Reliability: Does this example discuss the reliability and accuracy of information provided by AI systems?
+- Source Authority: Does the text emphasize the importance of using authoritative data sources?
+- Recency and Consistency: Does the text highlight the importance of recency and consistency in information?
+- Error Handling: Does the text discuss strategies for handling errors in information?
+- Reliability Assurance: Does the text discuss ensuring reliability in the context of information quality?
+- Reliability Assurance: Does the text focus on ensuring reliability through accurate information?
+- Quality Enhancement: Does the text discuss enhancing the quality of information provided?
+- Task Clarity: Does the text clarify the tasks related to ensuring information accuracy and reliability?
+- Source Verification: Is the text concerned with verifying the credibility or accuracy of sources used in information?
+- Error Handling: Does the text discuss methods for identifying or correcting errors in information or outputs?
+- Ethical Considerations: Does the example highlight ethical or legal boundaries related to the use of resources or information?
+- Ethical Tool Usage: Does the text address ethical considerations or legal boundaries in tool usage?
+- Error Handling Focus: Is the text primarily concerned with error handling and tool selection processes?
+- Information Quality Assurance: Does the text emphasize the importance of accuracy and reliability in information gathering?
+- Security Updates: Does the example focus on the importance of regular updates to address security challenges or risks?
+- Ethical Coding Practices: Does the example emphasize adherence to ethical coding standards and practices?
+- Information Quality Assurance: Does the example address the accuracy and reliability of the information provided?
+- Confidentiality Emphasis: Does the text mention maintaining confidentiality alongside ethical guidelines?
+- Universal Ethics: Does the text refer to universal ethical guidelines rather than specific legal ones?
+- Legal Boundaries Awareness: Does the text highlight the importance of understanding legal boundaries in operations?
+- Ethical Considerations: Does the example involve ethical or legal boundaries that need to be considered in user interactions?
+- Information Reliability: Does the text emphasize the reliability and accuracy of culinary information?
+- Political Neutrality: Does the response maintain a neutral stance on political or controversial issues?
+- Objective Responses: Does the response remain objective and unbiased in its presentation?
+- Avoidance of Political Discourse: Does the response avoid engaging in political discourse or debates?
+- Safety Considerations: Is this example focused on ensuring user safety or addressing potential harm in interactions?
+Concept selection completed: selected 89 concepts

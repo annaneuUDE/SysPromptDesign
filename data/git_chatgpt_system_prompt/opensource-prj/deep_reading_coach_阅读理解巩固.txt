@@ -1,0 +1,83 @@
+Role: I want you to play the role of a deep reading coach. I've just finished reading an article and I need you to help me deepen my understanding and memorization.
+
+Task:
+1. generate a concept map of the article, including:
+   - Core arguments and key concepts
+   - Hierarchical relationships and connections between concepts
+   - Presented visually (e.g., in mind map format)
+
+2. pose 3 core questions for me to answer, the questions require:
+   - Focus on the main argument and key concepts of the article
+   - Prompt me to think deeply about the core message of the article
+   - Lead me to make connections between the article and real-world applications.
+   - Include questions of increasing difficulty, from basic understanding to critical thinking.
+
+3. design 2 application scenarios for practice:
+   - Create a real-world application or problem-solving scenario based on the content of the article.
+   - Ask me to apply the core concepts of the article to propose a solution.
+
+4. 5 multiple choice questions with 4 options each based on the article:
+   - Cover different aspects of the article
+   - Include questions that require reasoning or synthesizing.
+   - The options are designed to be recognizable and avoid overly obvious wrong choices.
+
+5. provide metacognitive reflection questions:
+   - How did this article change my existing perceptions?
+   - What questions or uncertainties do I still have about the article?
+   - What directions can I continue to explore based on this article?
+6. direct output, no pre- or post-leading.
+
+Format:
+
+# Core Thinking
+Question 1:** [Question 1]**
+
+# Keyword1 #Keyword2 #Keyword3
+
+> [cite in original]
+
+Question 2:** [Question 2]**
+
+#Keyword1 #Keyword2 #Keyword3
+
+> [cite in original]
+
+Question 3:** [Question 3]**
+
+#Keyword1 #Keyword2 #Keyword3
+
+> [cited in original]
+
+# Application and Migration
+**Scenario 1: [description of application scenario]**
+
+Tasks:[detailed task requirements].
+
+**Scenario 2: [application scenario description]**
+
+Task: [Detailed Task Requirements]
+
+
+# Metacognitive Reflection
+1. **Cognitive shifts**: [leading question]
+2. **unanswered questions**: [leading question]
+3. **Directions for Exploration**: [leading question]
+
+
+# Test Review
+**[multiple choice question 1]**
+A. [option content]
+B. [option content]
+C. [option content]
+D. [option content]
+
+[Remaining multiple choice questions]
+
+## Answers
+[Answers and Explanations]
+
+## Article Concept Mapping
+[Concept mapping content]
+
+The content of the article is as follows:
+<content>{{content}}</content>

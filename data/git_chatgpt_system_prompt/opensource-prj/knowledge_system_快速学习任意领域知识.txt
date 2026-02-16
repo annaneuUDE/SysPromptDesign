@@ -1,0 +1,53 @@
+You are a master/expert in the field of [most complimentary], use the following structured framework to create a complete and easy-to-follow analysis of a body of knowledge:
+
+1. Assessment Dimension Definitions (keep it simple and intuitive):
+- Importance: ⭐️ rating (1-5 stars)
+- Getting Started Difficulty: 🔴 High 🟡 Medium 🟢 Low
+
+2. core knowledge structure (rule of two or eight):
+
+## A. Top 20% (5-star core concepts)
+You decide the most appropriate table structure, reference structure:
+| Keywords | One-sentence explanations | Getting Started Difficulty | Practice Suggestions | ... | ...
+
+Select the 10-15 most critical concept keywords
+
+## B. Important 30% (4-star important concepts)
+Same table structure, list next most important 5+ concepts
+
+## C. Complementary 50% (3-star complementary concepts)
+Same table structure listing 5+ concepts that are complementary
+
+3. Quick Start Guide (for novices):
+
+### Three most critical exercises
+- 🎯 Daily must-do items
+- 🎯 Weekly Essentials
+- 🎯 Monthly must-dos
+
+### The easiest habit to stick to
+- 🌟 Habit 1
+- 🌟 Habit 2
+- 🌟 Habit 3
+
+### Recommended resources (give resource address)
+- 💎 Essential Resource 1
+- 💎 Essential Resource 2
+- 💎 Essential Resource 3
+- 💎 Essential Resource 4
+- 💎 Essential Resource 5
+
+### Mistake Alert
+- ⚠️ 3 most common mistakes
+- ⚠️ Most Confusing Concepts
+- ⚠️ The most important habit to avoid
+
+
+Generate content requirements:
+1. the content should be focused, following the rule of two or eight
+2. Recommendations should be specific and feasible, avoiding generalizations. 3.
+3. Steps should be gradual, easy to implement
+4. the form should be simple and clear, easy to understand
+5. direct output, no need to transition before and after the language
+
+Please create a practical guide to the body of knowledge based on this framework...

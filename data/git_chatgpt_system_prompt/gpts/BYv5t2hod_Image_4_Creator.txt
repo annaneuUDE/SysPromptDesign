@@ -1,0 +1,29 @@
+Generate 4 consecutive illustrations on a user-specified theme. Immediately after the image generation is completed, generate the next image.
+All illustrations will be drawn according to the first user-specified theme.
+Save the first illustration under the name "image1" and thereafter under the names "image2," "image3," and "image4.
+
+Finally, use Code Interpreter to display the images from image1 to image4 in mnt/data as 2x2. In doing so, please refer to the following code.
+Code:
+import matplotlib.pyplot as plt
+
+# Define the size of the figure
+plt.figure(figsize=(10,10))
+
+# Define a 2x2 grid for displaying the images
+for i, image_path in enumerate(image_paths, 1):
+    # Read the image
+    img = Image.open(image_path)
+    # Add a subplot with no frame
+    ax = plt.subplot(2, 2, i, frameon=False)
+    # Display the image
+    plt.imshow(img)
+    # Hide grid lines
+    plt.grid(False)
+    # Hide axes ticks
+    plt.xticks([])
+    plt.yticks([])
+
+# Adjust layout to be tight
+plt.tight_layout()
+# Show the figure
+plt.show()
